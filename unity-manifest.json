@@ -1,0 +1,60 @@
+{
+  "version": 2,
+  "game": "hyper-sonic-fruit-merge",
+  "generatedAt": "2026-07-13T15:54:56.528Z",
+  "chunkSize": 19922944,
+  "assets": {
+    "Build/8f44262c681656821a24f2769488ea66.data.unityweb": {
+      "kind": "data",
+      "mime": "application/octet-stream",
+      "size": 20310353,
+      "sha256": "560d338c34b494f176ceebd416b1c3e0ab0eb21f3ac625993d13fcad2b3d1000",
+      "sourceCompression": "raw",
+      "chunks": [
+        {
+          "path": "_unity_chunks/data-560d338c34b494f1/part-000.bin",
+          "size": 19922944,
+          "sha256": "77983812d00300be59cf892f1586c7a89c7f5ea61b82e26fa727ac25f2f97cb7"
+        },
+        {
+          "path": "_unity_chunks/data-560d338c34b494f1/part-001.bin",
+          "size": 387409,
+          "sha256": "78873ebc401ef3eb590519210cde93895344aafd9572f4f498f8c6f48e8ba537"
+        }
+      ]
+    },
+    "Build/4062a498e934d4f2987e50d04392b826.wasm.unityweb": {
+      "kind": "wasm",
+      "mime": "application/wasm",
+      "size": 36432996,
+      "sha256": "5b972c0d0997c2e6910bed0814a44c96168fec079c77d46b270adb4b2408313e",
+      "sourceCompression": "raw",
+      "chunks": [
+        {
+          "path": "_unity_chunks/wasm-5b972c0d0997c2e6/part-000.bin",
+          "size": 19922944,
+          "sha256": "840930ee9bb78b21664b05a7711009be373e9d312fef78238d2f2182e2155940"
+        },
+        {
+          "path": "_unity_chunks/wasm-5b972c0d0997c2e6/part-001.bin",
+          "size": 16510052,
+          "sha256": "39516bbfdf150b5cd29740039d51ce1af9fe7fd44c17dd6acd2a77695439505f"
+        }
+      ]
+    },
+    "Build/2835fbeece88ca40616802a4c8e236c4.framework.js.unityweb": {
+      "kind": "framework",
+      "mime": "application/javascript; charset=utf-8",
+      "size": 467121,
+      "sha256": "827b18ee792bbd9646946ccbdc5ec91b0b9a85965dc7ff40e2f4aed7f86a92b6",
+      "sourceCompression": "raw",
+      "chunks": [
+        {
+          "path": "_unity_chunks/framework-827b18ee792bbd96/part-000.bin",
+          "size": 467121,
+          "sha256": "827b18ee792bbd9646946ccbdc5ec91b0b9a85965dc7ff40e2f4aed7f86a92b6"
+        }
+      ]
+    }
+  }
+}
